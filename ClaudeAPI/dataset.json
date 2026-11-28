@@ -1,0 +1,11 @@
+[
+  {
+    "task": "Write a single Python function `parse_s3_uri(uri: str) -> tuple[str, str]` that takes an S3 URI such as 's3://my-bucket/path/to/file.txt' and returns a tuple of (bucket_name, object_key). Raise a ValueError if the URI does not start with 's3://' or if the bucket name is empty. An empty key is allowed (e.g., 's3://my-bucket/' returns ('my-bucket', '')). Do not use any external libraries."
+  },
+  {
+    "task": "Produce a single JSON IAM policy document that grants read-only access (s3:GetObject and s3:ListBucket) to the S3 bucket named 'analytics-data'. ListBucket must apply only to the bucket ARN and must be restricted with a condition so that only keys under the 'reports/' prefix can be listed. GetObject must apply only to objects under 'arn:aws:s3:::analytics-data/reports/*'. Use policy Version '2012-10-17' and include a unique Sid for each statement."
+  },
+  {
+    "task": "Write a single Python regular expression (as a raw string assigned to a variable named `EC2_INSTANCE_ID_RE`) that fully matches valid AWS EC2 instance IDs. A valid ID is 'i-' followed by either exactly 8 or exactly 17 lowercase hexadecimal characters (0-9, a-f). It must reject uppercase hex, other lengths, and any leading or trailing characters. Examples that must match: 'i-1a2b3c4d', 'i-0abcdef1234567890'. Examples that must not match: 'i-1A2B3C4D', 'i-123', 'x-1a2b3c4d', 'i-0abcdef12345678901'."
+  }
+]
