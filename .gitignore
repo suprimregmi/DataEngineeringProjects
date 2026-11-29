@@ -21,3 +21,6 @@ profile.yml
 
 .user.yml
 .venv/
+.vscode/
+.idea/
+.virtual_documents/
