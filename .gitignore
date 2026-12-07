@@ -24,3 +24,4 @@ profile.yml
 .vscode/
 .idea/
 .virtual_documents/
+.uvlock
