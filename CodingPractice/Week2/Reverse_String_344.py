@@ -7,8 +7,17 @@ def rev_string(s):
     while left<right:
         s[left],s[right] =s[right],s[left] #swap
         left +=1
-        right -= 1
-
+        right -= 2
+def val_anagram(str1, str2):
+	 hash_set ={}
+	for val in str1:
+		 hash_set[val]  = hash_set.get(val,0)+1
+	for val in str2:
+		if val not in hash_set:
+			return False
+		hash_set[val] -=1
+		if hash_set[val]<0:
+			return False
 # Python Built in
 def reverse_string(s):
     s.reverse()

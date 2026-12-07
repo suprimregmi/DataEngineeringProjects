@@ -25,3 +25,23 @@ profile.yml
 .idea/
 .virtual_documents/
 .uvlock
+
+
+# ClaudeAPI
+ClaudeAPI/start.ipynb
+
+# Root configuration
+/pyproject.toml
+/uv.lock
+
+# ML_Ops
+ML_Ops/pyproject.toml
+ML_Ops/src/ml_ops/__init__.py
+
+# projectAPI
+projectAPI/.python-version
+projectAPI/pyproject.toml
+projectAPI/src/projectapi/__init__.py
+projectAPI/uv.lock
+pyproject.toml
+uv.lock
