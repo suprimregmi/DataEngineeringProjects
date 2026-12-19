@@ -24,11 +24,11 @@ print(result)
 
 
 
-# def twoSum(array, target):
-# 	hashmap ={}
-# 	 for i, j in enumerate(array):
-# 		 complement = target-j
-# 		 if complement in hashmap:
-# 			 return    [hashmap[complement] ,i]
-# 	     hashmap[j] =i
-# 	    return None
+def twoSum(array, target):
+	hashmap ={}
+	 for i, j in enumerate(array):
+		 complement = target-j
+		 if complement in hashmap:
+			 return    [hashmap[complement] ,i]
+	     hashmap[j] =i
+	    return None
